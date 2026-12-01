@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Pytest
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+*~
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Private keys and node state directories (prohibited in repo by TZ §9, §22)
+*.key
+*.pem
+**/identity.key
+test_*_state*/
+node_storage/
+downloads/
+
+# Local notes
+src - модули*.txt
