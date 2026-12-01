@@ -1,0 +1,1429 @@
+{
+    "configuration": {
+        "node_count": 20,
+        "k_bucket_size": 4,
+        "alpha": 3,
+        "trials": 5,
+        "schemes": [
+            "star",
+            "ring",
+            "tree",
+            "multi_seed"
+        ],
+        "controlled_node_ids": true
+    },
+    "raw_results": [
+        {
+            "scheme": "star",
+            "node_count": 20,
+            "node_ids": [
+                "a0b911aa1ef36b62e04a6064ae1d783d0a1512b6178bb7ac8a75b4d98d96bceb",
+                "d414a71d01e715674b3898205e9f5c32fe41b4d3e5ab766abd971b1bf6b0dfe6",
+                "3f20a39dcae75bc1c4a3cfa7e98b4d0d377ed9fa1e6790b8bc03e9b58cd91ba6",
+                "1885f6078d595dad7a7fd832e193d32dac6a628683817bb1f72a5367e5d842ea",
+                "f9ffa2e1d128fd16d7b0e84ba414525aa4d3efa7fe03d397ca9f03e1c8575a62",
+                "0f5cd4ed236c82e211a2c1d2a3c9a052911fa8cd447644c2d757e4aa08b8e06f",
+                "ad878705cd9bfd17b90550a802f24d99a36df3a070e9c52437eb1cfc74293cca",
+                "8ea0d969e36b21a727fba91e126710fc7214d27d8dc358116922704b674e7909",
+                "ccb2c05994f97f87f0bcfd24003081b6ba5a18bfcb3e34fbc61b24d453005489",
+                "dc4282259400d69c3619913c94cd71d607dad4692303053ee1392dbce9d1ef95",
+                "ee1f5e2b0e9f98fb69e1b975443ede6271ca1ca042b50ffff25702c7e087e8d7",
+                "04f899ae41af34b755bc05f1949feddbe3a7fc0ede863c467b988f31b498d496",
+                "2bf8db3c893c6f8bc265367b2a34571e38632eb90dcbe1ab3102f26a0a23127d",
+                "0ba0921b64e612ae777bf5d2ec4105f8d4ce04ef051070e7895f6f55f800e5cf",
+                "d73dfba09e795f667bfa320730da5247d90289766fec8d14f978545b8a12b5f9",
+                "30af443adea6e5f44445aa8b9970c2c70d4d3aab8afe1f8c21dd64eeeb68f66f",
+                "e97175517e2943eeb502dcc94819f072353bfd507cf37a4285b3e64f23e798a7",
+                "77397328e691d935732b842936899a1f9430a8ebfe65d8b21c328fb58a6d1128",
+                "c7871a341d5ceaa6a5fcdf20b61c223e73cd66abcd58767882dcf608e886f9f4",
+                "09966345acaa6e127ca5fe09ae136baca21b21065ca3ea495fac62a1b671704d"
+            ],
+            "rounds": 4,
+            "total_discovered": 162,
+            "total_rpc": 214,
+            "convergence_time": 0.8618668999988586,
+            "average_contacts": 9.15,
+            "min_contacts": 5,
+            "max_contacts": 11,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.45,
+            "sample_node_bucket_contents": {
+                "bucket_249": [
+                    "0ba0921b64e612ae"
+                ],
+                "bucket_250": [
+                    "0f5cd4ed236c82e2"
+                ],
+                "bucket_251": [
+                    "04f899ae41af34b7"
+                ],
+                "bucket_252": [
+                    "1885f6078d595dad"
+                ],
+                "bucket_253": [
+                    "3f20a39dcae75bc1",
+                    "2bf8db3c893c6f8b",
+                    "30af443adea6e5f4"
+                ],
+                "bucket_254": [
+                    "77397328e691d935"
+                ],
+                "bucket_255": [
+                    "a0b911aa1ef36b62"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 1
+        },
+        {
+            "scheme": "ring",
+            "node_count": 20,
+            "node_ids": [
+                "a0b911aa1ef36b62e04a6064ae1d783d0a1512b6178bb7ac8a75b4d98d96bceb",
+                "d414a71d01e715674b3898205e9f5c32fe41b4d3e5ab766abd971b1bf6b0dfe6",
+                "3f20a39dcae75bc1c4a3cfa7e98b4d0d377ed9fa1e6790b8bc03e9b58cd91ba6",
+                "1885f6078d595dad7a7fd832e193d32dac6a628683817bb1f72a5367e5d842ea",
+                "f9ffa2e1d128fd16d7b0e84ba414525aa4d3efa7fe03d397ca9f03e1c8575a62",
+                "0f5cd4ed236c82e211a2c1d2a3c9a052911fa8cd447644c2d757e4aa08b8e06f",
+                "ad878705cd9bfd17b90550a802f24d99a36df3a070e9c52437eb1cfc74293cca",
+                "8ea0d969e36b21a727fba91e126710fc7214d27d8dc358116922704b674e7909",
+                "ccb2c05994f97f87f0bcfd24003081b6ba5a18bfcb3e34fbc61b24d453005489",
+                "dc4282259400d69c3619913c94cd71d607dad4692303053ee1392dbce9d1ef95",
+                "ee1f5e2b0e9f98fb69e1b975443ede6271ca1ca042b50ffff25702c7e087e8d7",
+                "04f899ae41af34b755bc05f1949feddbe3a7fc0ede863c467b988f31b498d496",
+                "2bf8db3c893c6f8bc265367b2a34571e38632eb90dcbe1ab3102f26a0a23127d",
+                "0ba0921b64e612ae777bf5d2ec4105f8d4ce04ef051070e7895f6f55f800e5cf",
+                "d73dfba09e795f667bfa320730da5247d90289766fec8d14f978545b8a12b5f9",
+                "30af443adea6e5f44445aa8b9970c2c70d4d3aab8afe1f8c21dd64eeeb68f66f",
+                "e97175517e2943eeb502dcc94819f072353bfd507cf37a4285b3e64f23e798a7",
+                "77397328e691d935732b842936899a1f9430a8ebfe65d8b21c328fb58a6d1128",
+                "c7871a341d5ceaa6a5fcdf20b61c223e73cd66abcd58767882dcf608e886f9f4",
+                "09966345acaa6e127ca5fe09ae136baca21b21065ca3ea495fac62a1b671704d"
+            ],
+            "rounds": 5,
+            "total_discovered": 209,
+            "total_rpc": 253,
+            "convergence_time": 0.9921153001487255,
+            "average_contacts": 11.7,
+            "min_contacts": 8,
+            "max_contacts": 14,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.85,
+            "sample_node_bucket_contents": {
+                "bucket_249": [
+                    "0ba0921b64e612ae"
+                ],
+                "bucket_250": [
+                    "0f5cd4ed236c82e2"
+                ],
+                "bucket_251": [
+                    "04f899ae41af34b7"
+                ],
+                "bucket_252": [
+                    "1885f6078d595dad"
+                ],
+                "bucket_253": [
+                    "2bf8db3c893c6f8b",
+                    "3f20a39dcae75bc1",
+                    "30af443adea6e5f4"
+                ],
+                "bucket_254": [
+                    "77397328e691d935"
+                ],
+                "bucket_255": [
+                    "c7871a341d5ceaa6",
+                    "a0b911aa1ef36b62",
+                    "d414a71d01e71567",
+                    "f9ffa2e1d128fd16"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0446,
+            "trial": 1
+        },
+        {
+            "scheme": "tree",
+            "node_count": 20,
+            "node_ids": [
+                "a0b911aa1ef36b62e04a6064ae1d783d0a1512b6178bb7ac8a75b4d98d96bceb",
+                "d414a71d01e715674b3898205e9f5c32fe41b4d3e5ab766abd971b1bf6b0dfe6",
+                "3f20a39dcae75bc1c4a3cfa7e98b4d0d377ed9fa1e6790b8bc03e9b58cd91ba6",
+                "1885f6078d595dad7a7fd832e193d32dac6a628683817bb1f72a5367e5d842ea",
+                "f9ffa2e1d128fd16d7b0e84ba414525aa4d3efa7fe03d397ca9f03e1c8575a62",
+                "0f5cd4ed236c82e211a2c1d2a3c9a052911fa8cd447644c2d757e4aa08b8e06f",
+                "ad878705cd9bfd17b90550a802f24d99a36df3a070e9c52437eb1cfc74293cca",
+                "8ea0d969e36b21a727fba91e126710fc7214d27d8dc358116922704b674e7909",
+                "ccb2c05994f97f87f0bcfd24003081b6ba5a18bfcb3e34fbc61b24d453005489",
+                "dc4282259400d69c3619913c94cd71d607dad4692303053ee1392dbce9d1ef95",
+                "ee1f5e2b0e9f98fb69e1b975443ede6271ca1ca042b50ffff25702c7e087e8d7",
+                "04f899ae41af34b755bc05f1949feddbe3a7fc0ede863c467b988f31b498d496",
+                "2bf8db3c893c6f8bc265367b2a34571e38632eb90dcbe1ab3102f26a0a23127d",
+                "0ba0921b64e612ae777bf5d2ec4105f8d4ce04ef051070e7895f6f55f800e5cf",
+                "d73dfba09e795f667bfa320730da5247d90289766fec8d14f978545b8a12b5f9",
+                "30af443adea6e5f44445aa8b9970c2c70d4d3aab8afe1f8c21dd64eeeb68f66f",
+                "e97175517e2943eeb502dcc94819f072353bfd507cf37a4285b3e64f23e798a7",
+                "77397328e691d935732b842936899a1f9430a8ebfe65d8b21c328fb58a6d1128",
+                "c7871a341d5ceaa6a5fcdf20b61c223e73cd66abcd58767882dcf608e886f9f4",
+                "09966345acaa6e127ca5fe09ae136baca21b21065ca3ea495fac62a1b671704d"
+            ],
+            "rounds": 4,
+            "total_discovered": 196,
+            "total_rpc": 249,
+            "convergence_time": 0.9182210001163185,
+            "average_contacts": 11.15,
+            "min_contacts": 8,
+            "max_contacts": 14,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.65,
+            "sample_node_bucket_contents": {
+                "bucket_249": [
+                    "0ba0921b64e612ae"
+                ],
+                "bucket_250": [
+                    "0f5cd4ed236c82e2"
+                ],
+                "bucket_251": [
+                    "04f899ae41af34b7"
+                ],
+                "bucket_252": [
+                    "1885f6078d595dad"
+                ],
+                "bucket_253": [
+                    "3f20a39dcae75bc1",
+                    "2bf8db3c893c6f8b",
+                    "30af443adea6e5f4"
+                ],
+                "bucket_255": [
+                    "dc4282259400d69c",
+                    "a0b911aa1ef36b62",
+                    "d414a71d01e71567",
+                    "ee1f5e2b0e9f98fb"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 1
+        },
+        {
+            "scheme": "multi_seed",
+            "node_count": 20,
+            "node_ids": [
+                "a0b911aa1ef36b62e04a6064ae1d783d0a1512b6178bb7ac8a75b4d98d96bceb",
+                "d414a71d01e715674b3898205e9f5c32fe41b4d3e5ab766abd971b1bf6b0dfe6",
+                "3f20a39dcae75bc1c4a3cfa7e98b4d0d377ed9fa1e6790b8bc03e9b58cd91ba6",
+                "1885f6078d595dad7a7fd832e193d32dac6a628683817bb1f72a5367e5d842ea",
+                "f9ffa2e1d128fd16d7b0e84ba414525aa4d3efa7fe03d397ca9f03e1c8575a62",
+                "0f5cd4ed236c82e211a2c1d2a3c9a052911fa8cd447644c2d757e4aa08b8e06f",
+                "ad878705cd9bfd17b90550a802f24d99a36df3a070e9c52437eb1cfc74293cca",
+                "8ea0d969e36b21a727fba91e126710fc7214d27d8dc358116922704b674e7909",
+                "ccb2c05994f97f87f0bcfd24003081b6ba5a18bfcb3e34fbc61b24d453005489",
+                "dc4282259400d69c3619913c94cd71d607dad4692303053ee1392dbce9d1ef95",
+                "ee1f5e2b0e9f98fb69e1b975443ede6271ca1ca042b50ffff25702c7e087e8d7",
+                "04f899ae41af34b755bc05f1949feddbe3a7fc0ede863c467b988f31b498d496",
+                "2bf8db3c893c6f8bc265367b2a34571e38632eb90dcbe1ab3102f26a0a23127d",
+                "0ba0921b64e612ae777bf5d2ec4105f8d4ce04ef051070e7895f6f55f800e5cf",
+                "d73dfba09e795f667bfa320730da5247d90289766fec8d14f978545b8a12b5f9",
+                "30af443adea6e5f44445aa8b9970c2c70d4d3aab8afe1f8c21dd64eeeb68f66f",
+                "e97175517e2943eeb502dcc94819f072353bfd507cf37a4285b3e64f23e798a7",
+                "77397328e691d935732b842936899a1f9430a8ebfe65d8b21c328fb58a6d1128",
+                "c7871a341d5ceaa6a5fcdf20b61c223e73cd66abcd58767882dcf608e886f9f4",
+                "09966345acaa6e127ca5fe09ae136baca21b21065ca3ea495fac62a1b671704d"
+            ],
+            "rounds": 8,
+            "total_discovered": 231,
+            "total_rpc": 347,
+            "convergence_time": 1.3567585998680443,
+            "average_contacts": 11.95,
+            "min_contacts": 8,
+            "max_contacts": 14,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.85,
+            "sample_node_bucket_contents": {
+                "bucket_249": [
+                    "0ba0921b64e612ae"
+                ],
+                "bucket_250": [
+                    "0f5cd4ed236c82e2"
+                ],
+                "bucket_251": [
+                    "04f899ae41af34b7"
+                ],
+                "bucket_252": [
+                    "1885f6078d595dad"
+                ],
+                "bucket_253": [
+                    "30af443adea6e5f4",
+                    "3f20a39dcae75bc1"
+                ],
+                "bucket_254": [
+                    "77397328e691d935"
+                ],
+                "bucket_255": [
+                    "ee1f5e2b0e9f98fb",
+                    "d73dfba09e795f66",
+                    "e97175517e2943ee",
+                    "f9ffa2e1d128fd16"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 1
+        },
+        {
+            "scheme": "star",
+            "node_count": 20,
+            "node_ids": [
+                "55c7fce0386d349f296bf6dea6d4cbdf2058e87a5ec8de2f02e4db6456411c8e",
+                "80aeb9c61bdf494192ccc8b9930d2830d7bf881928c89ea8403cc3f3ceedac14",
+                "8a02e7f66cede9ed266524af51579fa72caa0d0030c73bceeb0643c78e185f16",
+                "96fb646a2dfc4322653813c587acb0bf0823b40076c37928d470c153b111b9cc",
+                "c13e9bde0022c4825a68ad8d6714b178a96e1a365d182f2bc0014e73299b8f28",
+                "64059001c90a7a426b6c341e61d7978a0955816bee43739f52771a8ab61fba1f",
+                "27c38dc6a859e487e62762928a423afd44c3742b6271d7482d661656d9dbf515",
+                "dd2c88218a4431175220554ea13e1bc4d6d828e3479f8a7ec6f5fb8697c8c63e",
+                "11a5d9ff43be3779300664531b0a775397d72f69954b2dd9873de6528cdd911f",
+                "b78df4a0af076339e68f5ff4a3b7d86a828c9e4672850b782b430d623a6a4c89",
+                "db2006d0a862899c5cb4ecebcefbcc86b74c02011c4511889d332c4667de90fe",
+                "ed921479b6049a9d66f69862d456a1c3cf8aae9279afd890729a57246fbe95c7",
+                "d1c39b52f4545563ce2b7f44177659362ce2c8d2dde466f3c12f745cafc1258f",
+                "81005b975d8af69ff3add8561cac30cb07aaddcfe9a3f5eea46234c4996a528a",
+                "28b3f66599d0e2fa152f7a481fe569d372687bdf6ab61c32c8c752ef96884959",
+                "b21c0549c1ceadcdc0a736c0e7ffd004138d579766d5e1894b586f5f178685bf",
+                "99a7aadc02bae8d4c7020615872d42ee11898c71dbf2f569c9d71b264e7dec0f",
+                "2cef7b6b6649c5b21be6ca754a302b3e1e3b66191c219dccbc965634960d803c",
+                "127aca3de36013885c297c10b1bf64bbbd08b636f43c7b1311662a02ef7dd1c0",
+                "f9391014fd1732f5f9c833819212403b2efc2e5d6dbecfe91e8ecc21745fdb80"
+            ],
+            "rounds": 4,
+            "total_discovered": 151,
+            "total_rpc": 230,
+            "convergence_time": 0.8006039999891073,
+            "average_contacts": 9.35,
+            "min_contacts": 6,
+            "max_contacts": 12,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.35,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "ed921479b6049a9d"
+                ],
+                "bucket_253": [
+                    "c13e9bde0022c482",
+                    "dd2c88218a443117",
+                    "db2006d0a862899c",
+                    "d1c39b52f4545563"
+                ],
+                "bucket_254": [
+                    "96fb646a2dfc4322",
+                    "8a02e7f66cede9ed",
+                    "80aeb9c61bdf4941",
+                    "81005b975d8af69f"
+                ],
+                "bucket_255": [
+                    "55c7fce0386d349f"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 2
+        },
+        {
+            "scheme": "ring",
+            "node_count": 20,
+            "node_ids": [
+                "55c7fce0386d349f296bf6dea6d4cbdf2058e87a5ec8de2f02e4db6456411c8e",
+                "80aeb9c61bdf494192ccc8b9930d2830d7bf881928c89ea8403cc3f3ceedac14",
+                "8a02e7f66cede9ed266524af51579fa72caa0d0030c73bceeb0643c78e185f16",
+                "96fb646a2dfc4322653813c587acb0bf0823b40076c37928d470c153b111b9cc",
+                "c13e9bde0022c4825a68ad8d6714b178a96e1a365d182f2bc0014e73299b8f28",
+                "64059001c90a7a426b6c341e61d7978a0955816bee43739f52771a8ab61fba1f",
+                "27c38dc6a859e487e62762928a423afd44c3742b6271d7482d661656d9dbf515",
+                "dd2c88218a4431175220554ea13e1bc4d6d828e3479f8a7ec6f5fb8697c8c63e",
+                "11a5d9ff43be3779300664531b0a775397d72f69954b2dd9873de6528cdd911f",
+                "b78df4a0af076339e68f5ff4a3b7d86a828c9e4672850b782b430d623a6a4c89",
+                "db2006d0a862899c5cb4ecebcefbcc86b74c02011c4511889d332c4667de90fe",
+                "ed921479b6049a9d66f69862d456a1c3cf8aae9279afd890729a57246fbe95c7",
+                "d1c39b52f4545563ce2b7f44177659362ce2c8d2dde466f3c12f745cafc1258f",
+                "81005b975d8af69ff3add8561cac30cb07aaddcfe9a3f5eea46234c4996a528a",
+                "28b3f66599d0e2fa152f7a481fe569d372687bdf6ab61c32c8c752ef96884959",
+                "b21c0549c1ceadcdc0a736c0e7ffd004138d579766d5e1894b586f5f178685bf",
+                "99a7aadc02bae8d4c7020615872d42ee11898c71dbf2f569c9d71b264e7dec0f",
+                "2cef7b6b6649c5b21be6ca754a302b3e1e3b66191c219dccbc965634960d803c",
+                "127aca3de36013885c297c10b1bf64bbbd08b636f43c7b1311662a02ef7dd1c0",
+                "f9391014fd1732f5f9c833819212403b2efc2e5d6dbecfe91e8ecc21745fdb80"
+            ],
+            "rounds": 5,
+            "total_discovered": 213,
+            "total_rpc": 265,
+            "convergence_time": 1.166783400112763,
+            "average_contacts": 12.05,
+            "min_contacts": 9,
+            "max_contacts": 14,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.6,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "ed921479b6049a9d"
+                ],
+                "bucket_253": [
+                    "dd2c88218a443117",
+                    "c13e9bde0022c482",
+                    "db2006d0a862899c",
+                    "d1c39b52f4545563"
+                ],
+                "bucket_254": [
+                    "8a02e7f66cede9ed",
+                    "80aeb9c61bdf4941",
+                    "96fb646a2dfc4322",
+                    "b78df4a0af076339"
+                ],
+                "bucket_255": [
+                    "127aca3de3601388",
+                    "55c7fce0386d349f",
+                    "2cef7b6b6649c5b2",
+                    "28b3f66599d0e2fa"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0711,
+            "trial": 2
+        },
+        {
+            "scheme": "tree",
+            "node_count": 20,
+            "node_ids": [
+                "55c7fce0386d349f296bf6dea6d4cbdf2058e87a5ec8de2f02e4db6456411c8e",
+                "80aeb9c61bdf494192ccc8b9930d2830d7bf881928c89ea8403cc3f3ceedac14",
+                "8a02e7f66cede9ed266524af51579fa72caa0d0030c73bceeb0643c78e185f16",
+                "96fb646a2dfc4322653813c587acb0bf0823b40076c37928d470c153b111b9cc",
+                "c13e9bde0022c4825a68ad8d6714b178a96e1a365d182f2bc0014e73299b8f28",
+                "64059001c90a7a426b6c341e61d7978a0955816bee43739f52771a8ab61fba1f",
+                "27c38dc6a859e487e62762928a423afd44c3742b6271d7482d661656d9dbf515",
+                "dd2c88218a4431175220554ea13e1bc4d6d828e3479f8a7ec6f5fb8697c8c63e",
+                "11a5d9ff43be3779300664531b0a775397d72f69954b2dd9873de6528cdd911f",
+                "b78df4a0af076339e68f5ff4a3b7d86a828c9e4672850b782b430d623a6a4c89",
+                "db2006d0a862899c5cb4ecebcefbcc86b74c02011c4511889d332c4667de90fe",
+                "ed921479b6049a9d66f69862d456a1c3cf8aae9279afd890729a57246fbe95c7",
+                "d1c39b52f4545563ce2b7f44177659362ce2c8d2dde466f3c12f745cafc1258f",
+                "81005b975d8af69ff3add8561cac30cb07aaddcfe9a3f5eea46234c4996a528a",
+                "28b3f66599d0e2fa152f7a481fe569d372687bdf6ab61c32c8c752ef96884959",
+                "b21c0549c1ceadcdc0a736c0e7ffd004138d579766d5e1894b586f5f178685bf",
+                "99a7aadc02bae8d4c7020615872d42ee11898c71dbf2f569c9d71b264e7dec0f",
+                "2cef7b6b6649c5b21be6ca754a302b3e1e3b66191c219dccbc965634960d803c",
+                "127aca3de36013885c297c10b1bf64bbbd08b636f43c7b1311662a02ef7dd1c0",
+                "f9391014fd1732f5f9c833819212403b2efc2e5d6dbecfe91e8ecc21745fdb80"
+            ],
+            "rounds": 4,
+            "total_discovered": 193,
+            "total_rpc": 259,
+            "convergence_time": 0.8216387999709696,
+            "average_contacts": 11.05,
+            "min_contacts": 9,
+            "max_contacts": 14,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.6,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "ed921479b6049a9d"
+                ],
+                "bucket_253": [
+                    "dd2c88218a443117",
+                    "d1c39b52f4545563",
+                    "c13e9bde0022c482",
+                    "db2006d0a862899c"
+                ],
+                "bucket_254": [
+                    "b78df4a0af076339",
+                    "96fb646a2dfc4322",
+                    "8a02e7f66cede9ed",
+                    "80aeb9c61bdf4941"
+                ],
+                "bucket_255": [
+                    "55c7fce0386d349f"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 2
+        },
+        {
+            "scheme": "multi_seed",
+            "node_count": 20,
+            "node_ids": [
+                "55c7fce0386d349f296bf6dea6d4cbdf2058e87a5ec8de2f02e4db6456411c8e",
+                "80aeb9c61bdf494192ccc8b9930d2830d7bf881928c89ea8403cc3f3ceedac14",
+                "8a02e7f66cede9ed266524af51579fa72caa0d0030c73bceeb0643c78e185f16",
+                "96fb646a2dfc4322653813c587acb0bf0823b40076c37928d470c153b111b9cc",
+                "c13e9bde0022c4825a68ad8d6714b178a96e1a365d182f2bc0014e73299b8f28",
+                "64059001c90a7a426b6c341e61d7978a0955816bee43739f52771a8ab61fba1f",
+                "27c38dc6a859e487e62762928a423afd44c3742b6271d7482d661656d9dbf515",
+                "dd2c88218a4431175220554ea13e1bc4d6d828e3479f8a7ec6f5fb8697c8c63e",
+                "11a5d9ff43be3779300664531b0a775397d72f69954b2dd9873de6528cdd911f",
+                "b78df4a0af076339e68f5ff4a3b7d86a828c9e4672850b782b430d623a6a4c89",
+                "db2006d0a862899c5cb4ecebcefbcc86b74c02011c4511889d332c4667de90fe",
+                "ed921479b6049a9d66f69862d456a1c3cf8aae9279afd890729a57246fbe95c7",
+                "d1c39b52f4545563ce2b7f44177659362ce2c8d2dde466f3c12f745cafc1258f",
+                "81005b975d8af69ff3add8561cac30cb07aaddcfe9a3f5eea46234c4996a528a",
+                "28b3f66599d0e2fa152f7a481fe569d372687bdf6ab61c32c8c752ef96884959",
+                "b21c0549c1ceadcdc0a736c0e7ffd004138d579766d5e1894b586f5f178685bf",
+                "99a7aadc02bae8d4c7020615872d42ee11898c71dbf2f569c9d71b264e7dec0f",
+                "2cef7b6b6649c5b21be6ca754a302b3e1e3b66191c219dccbc965634960d803c",
+                "127aca3de36013885c297c10b1bf64bbbd08b636f43c7b1311662a02ef7dd1c0",
+                "f9391014fd1732f5f9c833819212403b2efc2e5d6dbecfe91e8ecc21745fdb80"
+            ],
+            "rounds": 4,
+            "total_discovered": 178,
+            "total_rpc": 248,
+            "convergence_time": 0.7418309999629855,
+            "average_contacts": 10.45,
+            "min_contacts": 7,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.4,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "ed921479b6049a9d"
+                ],
+                "bucket_253": [
+                    "db2006d0a862899c",
+                    "c13e9bde0022c482",
+                    "dd2c88218a443117",
+                    "d1c39b52f4545563"
+                ],
+                "bucket_254": [
+                    "b21c0549c1ceadcd",
+                    "96fb646a2dfc4322",
+                    "8a02e7f66cede9ed",
+                    "81005b975d8af69f"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 2
+        },
+        {
+            "scheme": "star",
+            "node_count": 20,
+            "node_ids": [
+                "0defd00f4c586211968f7b2e416f07a084c237b36cc651c44e80b9d5c5dd0673",
+                "e73405b2f83224d143b1f6c0461dd09cb8a3b466f46f686cb3c621582d3b9529",
+                "4ec9626f3d39132e27c382fe9d8478ee07caabd48d747de7800c5afe22004af4",
+                "701b13d0b27a452f4bbcb27ad05e7df57d857d7de8850612ecc2dd49c1e062ec",
+                "5c7ac0dc65eb5be9d4f551e1276eb8793b2534b18bf002d85c43d9e7926aeaaf",
+                "3e45b7ba6ea9b4fc1b2b6d8dc40e25bf6a15577de43fe7332ea2037e4b54b57d",
+                "8471120841e0f9ef07efb7a68516772fcb0f39a6a51fc892704b6256f374f3ff",
+                "a2c5d6c9f8d5d918aaddbf630da58114f1e84f4c5e9b368e1a7501a564561269",
+                "f040c27168ad99e5a84075cf191758c2e80ef3b99b229f67836d61956d27bf30",
+                "62f6a38d8d986b4c57728f0a9bfb29d9c9b5ced0b309d0ed2baff679547ca828",
+                "96785f42a2bb55328798024717c5df8aa5a49def6700913aac4feab4bab9ec73",
+                "4b3d8c77dacd67141a629c2fdae2ac57a7abb669a8c0fc526291a78cfb2de689",
+                "7947cddd934f5161427436f0fee51efefa090d288475d399e87b6a7b151581b7",
+                "750aa4079d5392c3075f27d8e939fc8d4b526284c5a909d1bcf10934fe3778c5",
+                "ae8b39899c4d54272c93de6fa89f5a895a094e593143920314355f0ed7d11bab",
+                "d3066b0d5efd8b885b345016dd5a9c8cdbd76e7f9774fbd5ac7fb65756fe9263",
+                "8fc407bd23ea1a0219333dd5903e37d993bb4405d2f76ec965d0e71a8c77ef49",
+                "ce07e15364a5c3e72f7460669379a31e5d4af6a3603076f137e378ff9a5686bf",
+                "555aebc53b815f51e5adeee0dcf297339d3ed20bda63b6b29517bd456c95e3d4",
+                "971819750dd5d50b805234a109037dd7160f1531bc3302642ae67774a6c9c1fa"
+            ],
+            "rounds": 4,
+            "total_discovered": 142,
+            "total_rpc": 225,
+            "convergence_time": 0.9612013997975737,
+            "average_contacts": 9.15,
+            "min_contacts": 8,
+            "max_contacts": 11,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.15,
+            "sample_node_bucket_contents": {
+                "bucket_248": [
+                    "96785f42a2bb5532"
+                ],
+                "bucket_252": [
+                    "8fc407bd23ea1a02",
+                    "8471120841e0f9ef"
+                ],
+                "bucket_253": [
+                    "a2c5d6c9f8d5d918",
+                    "ae8b39899c4d5427"
+                ],
+                "bucket_254": [
+                    "f040c27168ad99e5",
+                    "e73405b2f83224d1",
+                    "d3066b0d5efd8b88",
+                    "ce07e15364a5c3e7"
+                ],
+                "bucket_255": [
+                    "0defd00f4c586211"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 3
+        },
+        {
+            "scheme": "ring",
+            "node_count": 20,
+            "node_ids": [
+                "0defd00f4c586211968f7b2e416f07a084c237b36cc651c44e80b9d5c5dd0673",
+                "e73405b2f83224d143b1f6c0461dd09cb8a3b466f46f686cb3c621582d3b9529",
+                "4ec9626f3d39132e27c382fe9d8478ee07caabd48d747de7800c5afe22004af4",
+                "701b13d0b27a452f4bbcb27ad05e7df57d857d7de8850612ecc2dd49c1e062ec",
+                "5c7ac0dc65eb5be9d4f551e1276eb8793b2534b18bf002d85c43d9e7926aeaaf",
+                "3e45b7ba6ea9b4fc1b2b6d8dc40e25bf6a15577de43fe7332ea2037e4b54b57d",
+                "8471120841e0f9ef07efb7a68516772fcb0f39a6a51fc892704b6256f374f3ff",
+                "a2c5d6c9f8d5d918aaddbf630da58114f1e84f4c5e9b368e1a7501a564561269",
+                "f040c27168ad99e5a84075cf191758c2e80ef3b99b229f67836d61956d27bf30",
+                "62f6a38d8d986b4c57728f0a9bfb29d9c9b5ced0b309d0ed2baff679547ca828",
+                "96785f42a2bb55328798024717c5df8aa5a49def6700913aac4feab4bab9ec73",
+                "4b3d8c77dacd67141a629c2fdae2ac57a7abb669a8c0fc526291a78cfb2de689",
+                "7947cddd934f5161427436f0fee51efefa090d288475d399e87b6a7b151581b7",
+                "750aa4079d5392c3075f27d8e939fc8d4b526284c5a909d1bcf10934fe3778c5",
+                "ae8b39899c4d54272c93de6fa89f5a895a094e593143920314355f0ed7d11bab",
+                "d3066b0d5efd8b885b345016dd5a9c8cdbd76e7f9774fbd5ac7fb65756fe9263",
+                "8fc407bd23ea1a0219333dd5903e37d993bb4405d2f76ec965d0e71a8c77ef49",
+                "ce07e15364a5c3e72f7460669379a31e5d4af6a3603076f137e378ff9a5686bf",
+                "555aebc53b815f51e5adeee0dcf297339d3ed20bda63b6b29517bd456c95e3d4",
+                "971819750dd5d50b805234a109037dd7160f1531bc3302642ae67774a6c9c1fa"
+            ],
+            "rounds": 5,
+            "total_discovered": 209,
+            "total_rpc": 258,
+            "convergence_time": 1.1506181999575347,
+            "average_contacts": 11.7,
+            "min_contacts": 9,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.4,
+            "sample_node_bucket_contents": {
+                "bucket_248": [
+                    "96785f42a2bb5532"
+                ],
+                "bucket_252": [
+                    "8fc407bd23ea1a02",
+                    "8471120841e0f9ef"
+                ],
+                "bucket_253": [
+                    "ae8b39899c4d5427",
+                    "a2c5d6c9f8d5d918"
+                ],
+                "bucket_254": [
+                    "d3066b0d5efd8b88",
+                    "ce07e15364a5c3e7",
+                    "f040c27168ad99e5",
+                    "e73405b2f83224d1"
+                ],
+                "bucket_255": [
+                    "555aebc53b815f51",
+                    "0defd00f4c586211",
+                    "4ec9626f3d39132e",
+                    "5c7ac0dc65eb5be9"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0354,
+            "trial": 3
+        },
+        {
+            "scheme": "tree",
+            "node_count": 20,
+            "node_ids": [
+                "0defd00f4c586211968f7b2e416f07a084c237b36cc651c44e80b9d5c5dd0673",
+                "e73405b2f83224d143b1f6c0461dd09cb8a3b466f46f686cb3c621582d3b9529",
+                "4ec9626f3d39132e27c382fe9d8478ee07caabd48d747de7800c5afe22004af4",
+                "701b13d0b27a452f4bbcb27ad05e7df57d857d7de8850612ecc2dd49c1e062ec",
+                "5c7ac0dc65eb5be9d4f551e1276eb8793b2534b18bf002d85c43d9e7926aeaaf",
+                "3e45b7ba6ea9b4fc1b2b6d8dc40e25bf6a15577de43fe7332ea2037e4b54b57d",
+                "8471120841e0f9ef07efb7a68516772fcb0f39a6a51fc892704b6256f374f3ff",
+                "a2c5d6c9f8d5d918aaddbf630da58114f1e84f4c5e9b368e1a7501a564561269",
+                "f040c27168ad99e5a84075cf191758c2e80ef3b99b229f67836d61956d27bf30",
+                "62f6a38d8d986b4c57728f0a9bfb29d9c9b5ced0b309d0ed2baff679547ca828",
+                "96785f42a2bb55328798024717c5df8aa5a49def6700913aac4feab4bab9ec73",
+                "4b3d8c77dacd67141a629c2fdae2ac57a7abb669a8c0fc526291a78cfb2de689",
+                "7947cddd934f5161427436f0fee51efefa090d288475d399e87b6a7b151581b7",
+                "750aa4079d5392c3075f27d8e939fc8d4b526284c5a909d1bcf10934fe3778c5",
+                "ae8b39899c4d54272c93de6fa89f5a895a094e593143920314355f0ed7d11bab",
+                "d3066b0d5efd8b885b345016dd5a9c8cdbd76e7f9774fbd5ac7fb65756fe9263",
+                "8fc407bd23ea1a0219333dd5903e37d993bb4405d2f76ec965d0e71a8c77ef49",
+                "ce07e15364a5c3e72f7460669379a31e5d4af6a3603076f137e378ff9a5686bf",
+                "555aebc53b815f51e5adeee0dcf297339d3ed20bda63b6b29517bd456c95e3d4",
+                "971819750dd5d50b805234a109037dd7160f1531bc3302642ae67774a6c9c1fa"
+            ],
+            "rounds": 4,
+            "total_discovered": 196,
+            "total_rpc": 269,
+            "convergence_time": 0.9920040001161397,
+            "average_contacts": 11.75,
+            "min_contacts": 9,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.55,
+            "sample_node_bucket_contents": {
+                "bucket_248": [
+                    "96785f42a2bb5532"
+                ],
+                "bucket_252": [
+                    "8471120841e0f9ef",
+                    "8fc407bd23ea1a02"
+                ],
+                "bucket_253": [
+                    "ae8b39899c4d5427",
+                    "a2c5d6c9f8d5d918"
+                ],
+                "bucket_254": [
+                    "e73405b2f83224d1",
+                    "f040c27168ad99e5"
+                ],
+                "bucket_255": [
+                    "62f6a38d8d986b4c",
+                    "0defd00f4c586211",
+                    "5c7ac0dc65eb5be9",
+                    "4ec9626f3d39132e"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 3
+        },
+        {
+            "scheme": "multi_seed",
+            "node_count": 20,
+            "node_ids": [
+                "0defd00f4c586211968f7b2e416f07a084c237b36cc651c44e80b9d5c5dd0673",
+                "e73405b2f83224d143b1f6c0461dd09cb8a3b466f46f686cb3c621582d3b9529",
+                "4ec9626f3d39132e27c382fe9d8478ee07caabd48d747de7800c5afe22004af4",
+                "701b13d0b27a452f4bbcb27ad05e7df57d857d7de8850612ecc2dd49c1e062ec",
+                "5c7ac0dc65eb5be9d4f551e1276eb8793b2534b18bf002d85c43d9e7926aeaaf",
+                "3e45b7ba6ea9b4fc1b2b6d8dc40e25bf6a15577de43fe7332ea2037e4b54b57d",
+                "8471120841e0f9ef07efb7a68516772fcb0f39a6a51fc892704b6256f374f3ff",
+                "a2c5d6c9f8d5d918aaddbf630da58114f1e84f4c5e9b368e1a7501a564561269",
+                "f040c27168ad99e5a84075cf191758c2e80ef3b99b229f67836d61956d27bf30",
+                "62f6a38d8d986b4c57728f0a9bfb29d9c9b5ced0b309d0ed2baff679547ca828",
+                "96785f42a2bb55328798024717c5df8aa5a49def6700913aac4feab4bab9ec73",
+                "4b3d8c77dacd67141a629c2fdae2ac57a7abb669a8c0fc526291a78cfb2de689",
+                "7947cddd934f5161427436f0fee51efefa090d288475d399e87b6a7b151581b7",
+                "750aa4079d5392c3075f27d8e939fc8d4b526284c5a909d1bcf10934fe3778c5",
+                "ae8b39899c4d54272c93de6fa89f5a895a094e593143920314355f0ed7d11bab",
+                "d3066b0d5efd8b885b345016dd5a9c8cdbd76e7f9774fbd5ac7fb65756fe9263",
+                "8fc407bd23ea1a0219333dd5903e37d993bb4405d2f76ec965d0e71a8c77ef49",
+                "ce07e15364a5c3e72f7460669379a31e5d4af6a3603076f137e378ff9a5686bf",
+                "555aebc53b815f51e5adeee0dcf297339d3ed20bda63b6b29517bd456c95e3d4",
+                "971819750dd5d50b805234a109037dd7160f1531bc3302642ae67774a6c9c1fa"
+            ],
+            "rounds": 4,
+            "total_discovered": 148,
+            "total_rpc": 228,
+            "convergence_time": 1.827759400010109,
+            "average_contacts": 10.25,
+            "min_contacts": 7,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.2,
+            "sample_node_bucket_contents": {
+                "bucket_248": [
+                    "96785f42a2bb5532"
+                ],
+                "bucket_252": [
+                    "8471120841e0f9ef",
+                    "8fc407bd23ea1a02"
+                ],
+                "bucket_253": [
+                    "a2c5d6c9f8d5d918",
+                    "ae8b39899c4d5427"
+                ],
+                "bucket_254": [
+                    "f040c27168ad99e5",
+                    "e73405b2f83224d1",
+                    "d3066b0d5efd8b88",
+                    "ce07e15364a5c3e7"
+                ],
+                "bucket_255": [
+                    "0defd00f4c586211",
+                    "5c7ac0dc65eb5be9",
+                    "4ec9626f3d39132e",
+                    "4b3d8c77dacd6714"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 3
+        },
+        {
+            "scheme": "star",
+            "node_count": 20,
+            "node_ids": [
+                "97705485ecbdc1e9b7c505c0ff3d84e21e7c272582881b612e48003ff2d042ed",
+                "b9b7614e3440e2f64443edc89e3aaf1a766e9bce0dae7e646f3e00268400203d",
+                "e7f4deaa7eb2c114d70963402f5f76fc7f0206a1cf3c6be5bdb8fa028f4505fb",
+                "236877126de469cef5fd473b015a808f70fa174c7f4be2ea805c9a01f25dab8e",
+                "e9223a96c4bb8dac68fe9641049024a31c345fd4187410f10306476784565354",
+                "2cc39bb37808587bafef3e2a92daa2e72052b17b640f07029a70878f7f28fa74",
+                "1f88ed097369a86fdda0d4280c99fc129d4dbb38d49b50cc52ea80f31d77dca4",
+                "958ba413f8da7a0ea9752c6fee880ed58aa6f5b9df4d6999dc63147d3ec8fb09",
+                "691135688e59dc8c95d650d6af193ff71c1f89fd2ec39549f424671323744fb9",
+                "abc836d7f82c6f6381aee0c46f9421cfe963fb465b37d3bc6b3e39a98c6b30d9",
+                "e122213c0303a54dce646afc93314176c65d960dc27d4cd35ccbc9cd45eae675",
+                "2fdc5e238d6c50fdf2a7f8a5a46ee8ea418ea67cada65990b04f7eaba2a38c8c",
+                "df6e2ce682b2ec48b43901a403bee9fcd72e8b4284ca619f3f9f07f3167232d2",
+                "28e7400807668982367a2f0f8a4abe71d9edae4afad543f55798a2e77b0218e7",
+                "301b2afdcc3f79d923b30c77b7f97e964a4cf518509956117bd56094c7bc1fc3",
+                "f8de4b36f9e738c2af69ebf32e2c58c13b47f53003db9e1a553dba3267574881",
+                "e11014c5ba2b8593e4b23d122feb56778555debf4f6940520bb3ed4228ee208a",
+                "efbc508673c039c67475d5c38c4c1ee03e76343207397741a2e5071cd7fb372e",
+                "bfcfccfe2a8e5d26c58e6b189798cd092df22bbfcdc2d921d612fca321e1ae70",
+                "c2c41b414f5b29aedac8f15a7b3682c04ae3e0c8c49a2ba15b9d7d1e4f0ed711"
+            ],
+            "rounds": 4,
+            "total_discovered": 128,
+            "total_rpc": 196,
+            "convergence_time": 1.1664068000391126,
+            "average_contacts": 7.05,
+            "min_contacts": 4,
+            "max_contacts": 12,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.25,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "df6e2ce682b2ec48"
+                ],
+                "bucket_253": [
+                    "e7f4deaa7eb2c114",
+                    "e9223a96c4bb8dac",
+                    "e122213c0303a54d",
+                    "e11014c5ba2b8593"
+                ],
+                "bucket_254": [
+                    "97705485ecbdc1e9"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 4
+        },
+        {
+            "scheme": "ring",
+            "node_count": 20,
+            "node_ids": [
+                "97705485ecbdc1e9b7c505c0ff3d84e21e7c272582881b612e48003ff2d042ed",
+                "b9b7614e3440e2f64443edc89e3aaf1a766e9bce0dae7e646f3e00268400203d",
+                "e7f4deaa7eb2c114d70963402f5f76fc7f0206a1cf3c6be5bdb8fa028f4505fb",
+                "236877126de469cef5fd473b015a808f70fa174c7f4be2ea805c9a01f25dab8e",
+                "e9223a96c4bb8dac68fe9641049024a31c345fd4187410f10306476784565354",
+                "2cc39bb37808587bafef3e2a92daa2e72052b17b640f07029a70878f7f28fa74",
+                "1f88ed097369a86fdda0d4280c99fc129d4dbb38d49b50cc52ea80f31d77dca4",
+                "958ba413f8da7a0ea9752c6fee880ed58aa6f5b9df4d6999dc63147d3ec8fb09",
+                "691135688e59dc8c95d650d6af193ff71c1f89fd2ec39549f424671323744fb9",
+                "abc836d7f82c6f6381aee0c46f9421cfe963fb465b37d3bc6b3e39a98c6b30d9",
+                "e122213c0303a54dce646afc93314176c65d960dc27d4cd35ccbc9cd45eae675",
+                "2fdc5e238d6c50fdf2a7f8a5a46ee8ea418ea67cada65990b04f7eaba2a38c8c",
+                "df6e2ce682b2ec48b43901a403bee9fcd72e8b4284ca619f3f9f07f3167232d2",
+                "28e7400807668982367a2f0f8a4abe71d9edae4afad543f55798a2e77b0218e7",
+                "301b2afdcc3f79d923b30c77b7f97e964a4cf518509956117bd56094c7bc1fc3",
+                "f8de4b36f9e738c2af69ebf32e2c58c13b47f53003db9e1a553dba3267574881",
+                "e11014c5ba2b8593e4b23d122feb56778555debf4f6940520bb3ed4228ee208a",
+                "efbc508673c039c67475d5c38c4c1ee03e76343207397741a2e5071cd7fb372e",
+                "bfcfccfe2a8e5d26c58e6b189798cd092df22bbfcdc2d921d612fca321e1ae70",
+                "c2c41b414f5b29aedac8f15a7b3682c04ae3e0c8c49a2ba15b9d7d1e4f0ed711"
+            ],
+            "rounds": 5,
+            "total_discovered": 231,
+            "total_rpc": 250,
+            "convergence_time": 1.0035222000442445,
+            "average_contacts": 11.9,
+            "min_contacts": 8,
+            "max_contacts": 15,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 5.0,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "df6e2ce682b2ec48"
+                ],
+                "bucket_253": [
+                    "e11014c5ba2b8593",
+                    "efbc508673c039c6",
+                    "e7f4deaa7eb2c114",
+                    "e9223a96c4bb8dac"
+                ],
+                "bucket_254": [
+                    "bfcfccfe2a8e5d26",
+                    "b9b7614e3440e2f6",
+                    "958ba413f8da7a0e",
+                    "97705485ecbdc1e9"
+                ],
+                "bucket_255": [
+                    "1f88ed097369a86f",
+                    "236877126de469ce",
+                    "2cc39bb37808587b",
+                    "691135688e59dc8c"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0769,
+            "trial": 4
+        },
+        {
+            "scheme": "tree",
+            "node_count": 20,
+            "node_ids": [
+                "97705485ecbdc1e9b7c505c0ff3d84e21e7c272582881b612e48003ff2d042ed",
+                "b9b7614e3440e2f64443edc89e3aaf1a766e9bce0dae7e646f3e00268400203d",
+                "e7f4deaa7eb2c114d70963402f5f76fc7f0206a1cf3c6be5bdb8fa028f4505fb",
+                "236877126de469cef5fd473b015a808f70fa174c7f4be2ea805c9a01f25dab8e",
+                "e9223a96c4bb8dac68fe9641049024a31c345fd4187410f10306476784565354",
+                "2cc39bb37808587bafef3e2a92daa2e72052b17b640f07029a70878f7f28fa74",
+                "1f88ed097369a86fdda0d4280c99fc129d4dbb38d49b50cc52ea80f31d77dca4",
+                "958ba413f8da7a0ea9752c6fee880ed58aa6f5b9df4d6999dc63147d3ec8fb09",
+                "691135688e59dc8c95d650d6af193ff71c1f89fd2ec39549f424671323744fb9",
+                "abc836d7f82c6f6381aee0c46f9421cfe963fb465b37d3bc6b3e39a98c6b30d9",
+                "e122213c0303a54dce646afc93314176c65d960dc27d4cd35ccbc9cd45eae675",
+                "2fdc5e238d6c50fdf2a7f8a5a46ee8ea418ea67cada65990b04f7eaba2a38c8c",
+                "df6e2ce682b2ec48b43901a403bee9fcd72e8b4284ca619f3f9f07f3167232d2",
+                "28e7400807668982367a2f0f8a4abe71d9edae4afad543f55798a2e77b0218e7",
+                "301b2afdcc3f79d923b30c77b7f97e964a4cf518509956117bd56094c7bc1fc3",
+                "f8de4b36f9e738c2af69ebf32e2c58c13b47f53003db9e1a553dba3267574881",
+                "e11014c5ba2b8593e4b23d122feb56778555debf4f6940520bb3ed4228ee208a",
+                "efbc508673c039c67475d5c38c4c1ee03e76343207397741a2e5071cd7fb372e",
+                "bfcfccfe2a8e5d26c58e6b189798cd092df22bbfcdc2d921d612fca321e1ae70",
+                "c2c41b414f5b29aedac8f15a7b3682c04ae3e0c8c49a2ba15b9d7d1e4f0ed711"
+            ],
+            "rounds": 4,
+            "total_discovered": 211,
+            "total_rpc": 260,
+            "convergence_time": 0.942908399971202,
+            "average_contacts": 11.3,
+            "min_contacts": 8,
+            "max_contacts": 15,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.95,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "df6e2ce682b2ec48"
+                ],
+                "bucket_253": [
+                    "e122213c0303a54d",
+                    "e9223a96c4bb8dac",
+                    "e7f4deaa7eb2c114",
+                    "e11014c5ba2b8593"
+                ],
+                "bucket_254": [
+                    "abc836d7f82c6f63",
+                    "97705485ecbdc1e9",
+                    "b9b7614e3440e2f6",
+                    "958ba413f8da7a0e"
+                ],
+                "bucket_255": [
+                    "1f88ed097369a86f",
+                    "236877126de469ce",
+                    "2cc39bb37808587b"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0044,
+            "trial": 4
+        },
+        {
+            "scheme": "multi_seed",
+            "node_count": 20,
+            "node_ids": [
+                "97705485ecbdc1e9b7c505c0ff3d84e21e7c272582881b612e48003ff2d042ed",
+                "b9b7614e3440e2f64443edc89e3aaf1a766e9bce0dae7e646f3e00268400203d",
+                "e7f4deaa7eb2c114d70963402f5f76fc7f0206a1cf3c6be5bdb8fa028f4505fb",
+                "236877126de469cef5fd473b015a808f70fa174c7f4be2ea805c9a01f25dab8e",
+                "e9223a96c4bb8dac68fe9641049024a31c345fd4187410f10306476784565354",
+                "2cc39bb37808587bafef3e2a92daa2e72052b17b640f07029a70878f7f28fa74",
+                "1f88ed097369a86fdda0d4280c99fc129d4dbb38d49b50cc52ea80f31d77dca4",
+                "958ba413f8da7a0ea9752c6fee880ed58aa6f5b9df4d6999dc63147d3ec8fb09",
+                "691135688e59dc8c95d650d6af193ff71c1f89fd2ec39549f424671323744fb9",
+                "abc836d7f82c6f6381aee0c46f9421cfe963fb465b37d3bc6b3e39a98c6b30d9",
+                "e122213c0303a54dce646afc93314176c65d960dc27d4cd35ccbc9cd45eae675",
+                "2fdc5e238d6c50fdf2a7f8a5a46ee8ea418ea67cada65990b04f7eaba2a38c8c",
+                "df6e2ce682b2ec48b43901a403bee9fcd72e8b4284ca619f3f9f07f3167232d2",
+                "28e7400807668982367a2f0f8a4abe71d9edae4afad543f55798a2e77b0218e7",
+                "301b2afdcc3f79d923b30c77b7f97e964a4cf518509956117bd56094c7bc1fc3",
+                "f8de4b36f9e738c2af69ebf32e2c58c13b47f53003db9e1a553dba3267574881",
+                "e11014c5ba2b8593e4b23d122feb56778555debf4f6940520bb3ed4228ee208a",
+                "efbc508673c039c67475d5c38c4c1ee03e76343207397741a2e5071cd7fb372e",
+                "bfcfccfe2a8e5d26c58e6b189798cd092df22bbfcdc2d921d612fca321e1ae70",
+                "c2c41b414f5b29aedac8f15a7b3682c04ae3e0c8c49a2ba15b9d7d1e4f0ed711"
+            ],
+            "rounds": 13,
+            "total_discovered": 246,
+            "total_rpc": 408,
+            "convergence_time": 2.2093735998496413,
+            "average_contacts": 10.7,
+            "min_contacts": 6,
+            "max_contacts": 14,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.7,
+            "sample_node_bucket_contents": {
+                "bucket_252": [
+                    "df6e2ce682b2ec48"
+                ],
+                "bucket_253": [
+                    "e11014c5ba2b8593",
+                    "e7f4deaa7eb2c114",
+                    "e9223a96c4bb8dac",
+                    "e122213c0303a54d"
+                ],
+                "bucket_254": [
+                    "abc836d7f82c6f63",
+                    "b9b7614e3440e2f6",
+                    "958ba413f8da7a0e",
+                    "97705485ecbdc1e9"
+                ],
+                "bucket_255": [
+                    "691135688e59dc8c",
+                    "1f88ed097369a86f",
+                    "28e7400807668982",
+                    "2fdc5e238d6c50fd"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0439,
+            "trial": 4
+        },
+        {
+            "scheme": "star",
+            "node_count": 20,
+            "node_ids": [
+                "1ee72aed4445f524e336ebc0e399fd92a0bae3057244dcbae683be22ba0b1850",
+                "616b5039ebd70b3448ce1d06bba0cdf03a09124cd6bef404f9d8152885493166",
+                "8c44955a9ce3b97c76ae5c8bc6ace4771ed58eb3cbdfa7c7ee2bf1b1bd050945",
+                "08d6f2effeb5c8df448228dfe5643a340926e7c572938510d982f4f6278edcfb",
+                "427fab6276e69491aaef3a30c4fe6f78ea99fc5d924c66cd7ee8c4825717933f",
+                "ce260c953302d7bff8c94fd5bdae44d26596d1637ba16b396f241b20d68333a9",
+                "08acb24530d8c0c26b5832d0d8955dd7e8a346ddfd74d6255bda947a86f5ad98",
+                "44adf062d5783e885249e6d72261dc084567044e0594f3758c7c8dec108fcfbe",
+                "fb7c49deab187d8bd51fd10c62698a138873e962b597ac73d18128be60491915",
+                "c98e5a8bcfb0a8c360cc48b060057eac8f75362a4ea2ed72b9c328372fbdcba1",
+                "2dad0cdcecf9ba9d4f3d4cae14f3276bbcdf6caebc3a7e7f0f64a674e8e7dcb2",
+                "955e778bd390024e5ec6426dd6f875e8313bf3d2350f66707b7a2d7ce31a70c4",
+                "36ebdc0524aa937fbc1ae6c8712a715be51d6d7558a50ec7c2d6f2e585f5ced4",
+                "b5b4bd2c81262f0731e9c352e7f43a13546325ec5cb29771debf70c4359908e4",
+                "7276e98209d3b74ded990b068cc08b6f70e7ff40e9c1f6ddf8d5fb310617da99",
+                "7e993db290cf8562f631014305c817d54fbc7a020432c1d8edc081f71edaafdc",
+                "705b1f93abfe34b190e917e7effa7d308e8c63247e0229bf3f2214476d996d00",
+                "b0c515790c7a4d07c8973b8049326be4049a20d0fcd750b99537780b717d1892",
+                "e7999a7e36a2c9d14024051846c0506e46c21440adee3708b81f5dce03c4fe8d",
+                "39d88272f8b9369d3170d762d7039805b46ff31860cb662b564cd137cf12093b"
+            ],
+            "rounds": 4,
+            "total_discovered": 96,
+            "total_rpc": 195,
+            "convergence_time": 1.0543450000695884,
+            "average_contacts": 7.7,
+            "min_contacts": 5,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 3.75,
+            "sample_node_bucket_contents": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "1ee72aed4445f524",
+                    "08acb24530d8c0c2",
+                    "08d6f2effeb5c8df"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 5
+        },
+        {
+            "scheme": "ring",
+            "node_count": 20,
+            "node_ids": [
+                "1ee72aed4445f524e336ebc0e399fd92a0bae3057244dcbae683be22ba0b1850",
+                "616b5039ebd70b3448ce1d06bba0cdf03a09124cd6bef404f9d8152885493166",
+                "8c44955a9ce3b97c76ae5c8bc6ace4771ed58eb3cbdfa7c7ee2bf1b1bd050945",
+                "08d6f2effeb5c8df448228dfe5643a340926e7c572938510d982f4f6278edcfb",
+                "427fab6276e69491aaef3a30c4fe6f78ea99fc5d924c66cd7ee8c4825717933f",
+                "ce260c953302d7bff8c94fd5bdae44d26596d1637ba16b396f241b20d68333a9",
+                "08acb24530d8c0c26b5832d0d8955dd7e8a346ddfd74d6255bda947a86f5ad98",
+                "44adf062d5783e885249e6d72261dc084567044e0594f3758c7c8dec108fcfbe",
+                "fb7c49deab187d8bd51fd10c62698a138873e962b597ac73d18128be60491915",
+                "c98e5a8bcfb0a8c360cc48b060057eac8f75362a4ea2ed72b9c328372fbdcba1",
+                "2dad0cdcecf9ba9d4f3d4cae14f3276bbcdf6caebc3a7e7f0f64a674e8e7dcb2",
+                "955e778bd390024e5ec6426dd6f875e8313bf3d2350f66707b7a2d7ce31a70c4",
+                "36ebdc0524aa937fbc1ae6c8712a715be51d6d7558a50ec7c2d6f2e585f5ced4",
+                "b5b4bd2c81262f0731e9c352e7f43a13546325ec5cb29771debf70c4359908e4",
+                "7276e98209d3b74ded990b068cc08b6f70e7ff40e9c1f6ddf8d5fb310617da99",
+                "7e993db290cf8562f631014305c817d54fbc7a020432c1d8edc081f71edaafdc",
+                "705b1f93abfe34b190e917e7effa7d308e8c63247e0229bf3f2214476d996d00",
+                "b0c515790c7a4d07c8973b8049326be4049a20d0fcd750b99537780b717d1892",
+                "e7999a7e36a2c9d14024051846c0506e46c21440adee3708b81f5dce03c4fe8d",
+                "39d88272f8b9369d3170d762d7039805b46ff31860cb662b564cd137cf12093b"
+            ],
+            "rounds": 5,
+            "total_discovered": 231,
+            "total_rpc": 281,
+            "convergence_time": 1.1739345001988113,
+            "average_contacts": 12.0,
+            "min_contacts": 10,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.45,
+            "sample_node_bucket_contents": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "08d6f2effeb5c8df",
+                    "08acb24530d8c0c2",
+                    "1ee72aed4445f524"
+                ],
+                "bucket_254": [
+                    "616b5039ebd70b34",
+                    "427fab6276e69491",
+                    "7e993db290cf8562",
+                    "705b1f93abfe34b1"
+                ],
+                "bucket_255": [
+                    "e7999a7e36a2c9d1",
+                    "b0c515790c7a4d07",
+                    "8c44955a9ce3b97c"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0213,
+            "trial": 5
+        },
+        {
+            "scheme": "tree",
+            "node_count": 20,
+            "node_ids": [
+                "1ee72aed4445f524e336ebc0e399fd92a0bae3057244dcbae683be22ba0b1850",
+                "616b5039ebd70b3448ce1d06bba0cdf03a09124cd6bef404f9d8152885493166",
+                "8c44955a9ce3b97c76ae5c8bc6ace4771ed58eb3cbdfa7c7ee2bf1b1bd050945",
+                "08d6f2effeb5c8df448228dfe5643a340926e7c572938510d982f4f6278edcfb",
+                "427fab6276e69491aaef3a30c4fe6f78ea99fc5d924c66cd7ee8c4825717933f",
+                "ce260c953302d7bff8c94fd5bdae44d26596d1637ba16b396f241b20d68333a9",
+                "08acb24530d8c0c26b5832d0d8955dd7e8a346ddfd74d6255bda947a86f5ad98",
+                "44adf062d5783e885249e6d72261dc084567044e0594f3758c7c8dec108fcfbe",
+                "fb7c49deab187d8bd51fd10c62698a138873e962b597ac73d18128be60491915",
+                "c98e5a8bcfb0a8c360cc48b060057eac8f75362a4ea2ed72b9c328372fbdcba1",
+                "2dad0cdcecf9ba9d4f3d4cae14f3276bbcdf6caebc3a7e7f0f64a674e8e7dcb2",
+                "955e778bd390024e5ec6426dd6f875e8313bf3d2350f66707b7a2d7ce31a70c4",
+                "36ebdc0524aa937fbc1ae6c8712a715be51d6d7558a50ec7c2d6f2e585f5ced4",
+                "b5b4bd2c81262f0731e9c352e7f43a13546325ec5cb29771debf70c4359908e4",
+                "7276e98209d3b74ded990b068cc08b6f70e7ff40e9c1f6ddf8d5fb310617da99",
+                "7e993db290cf8562f631014305c817d54fbc7a020432c1d8edc081f71edaafdc",
+                "705b1f93abfe34b190e917e7effa7d308e8c63247e0229bf3f2214476d996d00",
+                "b0c515790c7a4d07c8973b8049326be4049a20d0fcd750b99537780b717d1892",
+                "e7999a7e36a2c9d14024051846c0506e46c21440adee3708b81f5dce03c4fe8d",
+                "39d88272f8b9369d3170d762d7039805b46ff31860cb662b564cd137cf12093b"
+            ],
+            "rounds": 4,
+            "total_discovered": 163,
+            "total_rpc": 242,
+            "convergence_time": 0.9670477001927793,
+            "average_contacts": 10.95,
+            "min_contacts": 5,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.25,
+            "sample_node_bucket_contents": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "08d6f2effeb5c8df",
+                    "08acb24530d8c0c2",
+                    "1ee72aed4445f524"
+                ],
+                "bucket_254": [
+                    "616b5039ebd70b34",
+                    "427fab6276e69491",
+                    "44adf062d5783e88",
+                    "7276e98209d3b74d"
+                ],
+                "bucket_255": [
+                    "c98e5a8bcfb0a8c3",
+                    "8c44955a9ce3b97c",
+                    "fb7c49deab187d8b"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 5
+        },
+        {
+            "scheme": "multi_seed",
+            "node_count": 20,
+            "node_ids": [
+                "1ee72aed4445f524e336ebc0e399fd92a0bae3057244dcbae683be22ba0b1850",
+                "616b5039ebd70b3448ce1d06bba0cdf03a09124cd6bef404f9d8152885493166",
+                "8c44955a9ce3b97c76ae5c8bc6ace4771ed58eb3cbdfa7c7ee2bf1b1bd050945",
+                "08d6f2effeb5c8df448228dfe5643a340926e7c572938510d982f4f6278edcfb",
+                "427fab6276e69491aaef3a30c4fe6f78ea99fc5d924c66cd7ee8c4825717933f",
+                "ce260c953302d7bff8c94fd5bdae44d26596d1637ba16b396f241b20d68333a9",
+                "08acb24530d8c0c26b5832d0d8955dd7e8a346ddfd74d6255bda947a86f5ad98",
+                "44adf062d5783e885249e6d72261dc084567044e0594f3758c7c8dec108fcfbe",
+                "fb7c49deab187d8bd51fd10c62698a138873e962b597ac73d18128be60491915",
+                "c98e5a8bcfb0a8c360cc48b060057eac8f75362a4ea2ed72b9c328372fbdcba1",
+                "2dad0cdcecf9ba9d4f3d4cae14f3276bbcdf6caebc3a7e7f0f64a674e8e7dcb2",
+                "955e778bd390024e5ec6426dd6f875e8313bf3d2350f66707b7a2d7ce31a70c4",
+                "36ebdc0524aa937fbc1ae6c8712a715be51d6d7558a50ec7c2d6f2e585f5ced4",
+                "b5b4bd2c81262f0731e9c352e7f43a13546325ec5cb29771debf70c4359908e4",
+                "7276e98209d3b74ded990b068cc08b6f70e7ff40e9c1f6ddf8d5fb310617da99",
+                "7e993db290cf8562f631014305c817d54fbc7a020432c1d8edc081f71edaafdc",
+                "705b1f93abfe34b190e917e7effa7d308e8c63247e0229bf3f2214476d996d00",
+                "b0c515790c7a4d07c8973b8049326be4049a20d0fcd750b99537780b717d1892",
+                "e7999a7e36a2c9d14024051846c0506e46c21440adee3708b81f5dce03c4fe8d",
+                "39d88272f8b9369d3170d762d7039805b46ff31860cb662b564cd137cf12093b"
+            ],
+            "rounds": 8,
+            "total_discovered": 191,
+            "total_rpc": 322,
+            "convergence_time": 1.8042687000706792,
+            "average_contacts": 11.65,
+            "min_contacts": 11,
+            "max_contacts": 13,
+            "non_full_nodes": 20,
+            "non_full_fraction": 1.0,
+            "avg_non_empty_buckets": 4.45,
+            "sample_node_bucket_contents": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "08acb24530d8c0c2",
+                    "1ee72aed4445f524",
+                    "08d6f2effeb5c8df"
+                ],
+                "bucket_254": [
+                    "705b1f93abfe34b1",
+                    "427fab6276e69491",
+                    "7e993db290cf8562",
+                    "7276e98209d3b74d"
+                ],
+                "bucket_255": [
+                    "b5b4bd2c81262f07",
+                    "b0c515790c7a4d07"
+                ]
+            },
+            "converged": true,
+            "operational_converged": true,
+            "final_lookup_success_rate": 1.0,
+            "final_contacts_delta": 0.0,
+            "trial": 5
+        }
+    ],
+    "summary": [
+        {
+            "scheme": "star",
+            "trials": 5,
+            "average_convergence_time": 0.9688848199788481,
+            "min_convergence_time": 0.8006039999891073,
+            "max_convergence_time": 1.1664068000391126,
+            "average_rpc": 212.0,
+            "min_rpc": 195,
+            "max_rpc": 230,
+            "average_contacts": 8.48,
+            "average_non_full_fraction": 1.0,
+            "average_non_empty_buckets": 4.19,
+            "sample_k_bucket_occupancy": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "1ee72aed4445f524",
+                    "08acb24530d8c0c2",
+                    "08d6f2effeb5c8df"
+                ]
+            },
+            "successful_convergence_runs": 5,
+            "convergence_success_rate": 1.0
+        },
+        {
+            "scheme": "ring",
+            "trials": 5,
+            "average_convergence_time": 1.097394720092416,
+            "min_convergence_time": 0.9921153001487255,
+            "max_convergence_time": 1.1739345001988113,
+            "average_rpc": 261.4,
+            "min_rpc": 250,
+            "max_rpc": 281,
+            "average_contacts": 11.870000000000001,
+            "average_non_full_fraction": 1.0,
+            "average_non_empty_buckets": 4.66,
+            "sample_k_bucket_occupancy": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "08d6f2effeb5c8df",
+                    "08acb24530d8c0c2",
+                    "1ee72aed4445f524"
+                ],
+                "bucket_254": [
+                    "616b5039ebd70b34",
+                    "427fab6276e69491",
+                    "7e993db290cf8562",
+                    "705b1f93abfe34b1"
+                ],
+                "bucket_255": [
+                    "e7999a7e36a2c9d1",
+                    "b0c515790c7a4d07",
+                    "8c44955a9ce3b97c"
+                ]
+            },
+            "successful_convergence_runs": 5,
+            "convergence_success_rate": 1.0
+        },
+        {
+            "scheme": "tree",
+            "trials": 5,
+            "average_convergence_time": 0.9283639800734818,
+            "min_convergence_time": 0.8216387999709696,
+            "max_convergence_time": 0.9920040001161397,
+            "average_rpc": 255.8,
+            "min_rpc": 242,
+            "max_rpc": 269,
+            "average_contacts": 11.24,
+            "average_non_full_fraction": 1.0,
+            "average_non_empty_buckets": 4.6,
+            "sample_k_bucket_occupancy": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "08d6f2effeb5c8df",
+                    "08acb24530d8c0c2",
+                    "1ee72aed4445f524"
+                ],
+                "bucket_254": [
+                    "616b5039ebd70b34",
+                    "427fab6276e69491",
+                    "44adf062d5783e88",
+                    "7276e98209d3b74d"
+                ],
+                "bucket_255": [
+                    "c98e5a8bcfb0a8c3",
+                    "8c44955a9ce3b97c",
+                    "fb7c49deab187d8b"
+                ]
+            },
+            "successful_convergence_runs": 5,
+            "convergence_success_rate": 1.0
+        },
+        {
+            "scheme": "multi_seed",
+            "trials": 5,
+            "average_convergence_time": 1.587998259952292,
+            "min_convergence_time": 0.7418309999629855,
+            "max_convergence_time": 2.2093735998496413,
+            "average_rpc": 310.6,
+            "min_rpc": 228,
+            "max_rpc": 408,
+            "average_contacts": 10.999999999999998,
+            "average_non_full_fraction": 1.0,
+            "average_non_empty_buckets": 4.52,
+            "sample_k_bucket_occupancy": {
+                "bucket_251": [
+                    "36ebdc0524aa937f"
+                ],
+                "bucket_252": [
+                    "2dad0cdcecf9ba9d"
+                ],
+                "bucket_253": [
+                    "08acb24530d8c0c2",
+                    "1ee72aed4445f524",
+                    "08d6f2effeb5c8df"
+                ],
+                "bucket_254": [
+                    "705b1f93abfe34b1",
+                    "427fab6276e69491",
+                    "7e993db290cf8562",
+                    "7276e98209d3b74d"
+                ],
+                "bucket_255": [
+                    "b5b4bd2c81262f07",
+                    "b0c515790c7a4d07"
+                ]
+            },
+            "successful_convergence_runs": 5,
+            "convergence_success_rate": 1.0
+        }
+    ]
+}

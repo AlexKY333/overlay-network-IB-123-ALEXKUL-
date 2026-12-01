@@ -1,0 +1,119 @@
+{
+  "timestamp": 1795623810.7027676,
+  "latency_metrics": {
+    "cold_session_handshake_first_message": {
+      "count": 30,
+      "min": 0.000948,
+      "max": 0.024859,
+      "median": 0.001822,
+      "mean": 0.002498,
+      "p95": 0.002704
+    },
+    "warm_session_established_message": {
+      "count": 30,
+      "min": 1.2e-05,
+      "max": 4.1e-05,
+      "median": 2e-05,
+      "mean": 2e-05,
+      "p95": 3e-05
+    }
+  },
+  "file_transfer_benchmarks": {
+    "100_kb": {
+      "file_size_bytes": 102400,
+      "total_wire_bytes": 103272,
+      "overhead_bytes": 872,
+      "protocol_overhead_percent": 0.852,
+      "goodput_kib_s": {
+        "count": 5,
+        "min": 39846.987294,
+        "max": 115928.581404,
+        "median": 104427.75334,
+        "mean": 90349.327427,
+        "p95": null
+      }
+    },
+    "1024_kb": {
+      "file_size_bytes": 1048576,
+      "total_wire_bytes": 1055670,
+      "overhead_bytes": 7094,
+      "protocol_overhead_percent": 0.677,
+      "goodput_kib_s": {
+        "count": 5,
+        "min": 72716.427188,
+        "max": 83944.7466,
+        "median": 82960.657449,
+        "mean": 81157.863001,
+        "p95": null
+      }
+    },
+    "5120_kb": {
+      "file_size_bytes": 5242880,
+      "total_wire_bytes": 5278610,
+      "overhead_bytes": 35730,
+      "protocol_overhead_percent": 0.681,
+      "goodput_kib_s": {
+        "count": 5,
+        "min": 88626.85504,
+        "max": 143853.763196,
+        "median": 117714.950515,
+        "mean": 113255.481518,
+        "p95": null
+      }
+    }
+  },
+  "tunnel_performance_metrics": {
+    "tunnel_build_time_s": {
+      "count": 30,
+      "min": 7.3e-05,
+      "max": 0.000217,
+      "median": 8.1e-05,
+      "mean": 9.2e-05,
+      "p95": 0.000121
+    },
+    "failure_detection_time_s": {
+      "count": 30,
+      "min": 1e-06,
+      "max": 3e-06,
+      "median": 1e-06,
+      "mean": 1e-06,
+      "p95": 2e-06
+    },
+    "failover_switch_time_s": {
+      "count": 30,
+      "min": 7.6e-05,
+      "max": 0.000179,
+      "median": 8.3e-05,
+      "mean": 9.7e-05,
+      "p95": 0.000149
+    },
+    "total_recovery_delivery_time_s": {
+      "count": 30,
+      "min": 7.7e-05,
+      "max": 0.000181,
+      "median": 8.4e-05,
+      "mean": 9.8e-05,
+      "p95": 0.000151
+    }
+  },
+  "dht_churn_resilience": {
+    "churn_0pct": {
+      "churn_rate": 0.0,
+      "trials": 30,
+      "successes": 30,
+      "success_rate_percent": 100.0
+    },
+    "churn_20pct": {
+      "churn_rate": 0.2,
+      "trials": 30,
+      "successes": 30,
+      "success_rate_percent": 100.0
+    },
+    "churn_40pct": {
+      "churn_rate": 0.4,
+      "trials": 30,
+      "successes": 29,
+      "success_rate_percent": 96.7
+    }
+  }
+}
